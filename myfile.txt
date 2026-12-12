@@ -1,1 +1,0 @@
-this is creat command in fs using writefile('')
